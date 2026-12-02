@@ -18,6 +18,7 @@ def test_csv_empty(tmp_path):
     assert revenue_from_csv(csv_file) == 0
     assert total_quantity_from_csv(csv_file) == 0
 
+
 def test_csv_missing_file(tmp_path):
     with pytest.raises(FileNotFoundError):
         revenue_from_csv(tmp_path / "missing.csv")
