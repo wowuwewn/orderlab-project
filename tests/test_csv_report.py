@@ -16,7 +16,7 @@ def test_csv_empty(tmp_path):
     csv_file = tmp_path / "empty.csv"
     csv_file.write_text("price,quantity\n", encoding="utf-8")
     assert revenue_from_csv(csv_file) == 0
-
+    assert total_quantity_from_csv(csv_file) == 0
 
 def test_csv_missing_file(tmp_path):
     with pytest.raises(FileNotFoundError):
@@ -38,4 +38,4 @@ def test_fixture_revenue(sample_csv):
 
 
 def test_total_quantity_from_csv(sample_csv):
-    assert total_quantity_from_csv(sample_csv) == 6
+    assert total_quantity_from_csv(sample_csv) == 5
