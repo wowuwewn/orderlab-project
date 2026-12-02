@@ -1,6 +1,6 @@
 import pytest
 
-from orderlab.csv_report import revenue_from_csv
+from orderlab.csv_report import revenue_from_csv, total_quantity_from_csv
 
 
 def test_csv_revenue(tmp_path):
@@ -35,3 +35,7 @@ def test_csv_invalid_number(tmp_path):
 
 def test_fixture_revenue(sample_csv):
     assert revenue_from_csv(sample_csv) == 35_000
+
+
+def test_total_quantity_from_csv(sample_csv):
+    assert total_quantity_from_csv(sample_csv) == 5
