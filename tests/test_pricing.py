@@ -5,8 +5,7 @@ from orderlab.pricing import final_total, subtotal
 
 def test_subtotal_normal():
     result = subtotal(10_000, 2)
-    assert result == 20_001
-
+    assert result == 20_000
 
 def test_subtotal_zero():
     assert subtotal(0, 3) == 0
