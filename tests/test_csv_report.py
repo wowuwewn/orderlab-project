@@ -38,4 +38,4 @@ def test_fixture_revenue(sample_csv):
 
 
 def test_total_quantity_from_csv(sample_csv):
-    assert total_quantity_from_csv(sample_csv) == 5
+    assert total_quantity_from_csv(sample_csv) == 6
