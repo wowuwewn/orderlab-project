@@ -78,3 +78,13 @@ main에 push하면 검사 후 보고서를 생성하고 GitHub Pages에 배포�
 복구 과정에서 함수 사이 빈 줄이 부족해 형식 검사에 걸렸고, `ruff format`으로 정리했습니다.
 
 [테스트 실패 재현 기록](https://github.com/wowuwewn/orderlab-project/actions/runs/46813822100)
+
+### PR에서 테스트 실패 확인
+
+CSV 수량 합계의 예상값을 `5`에서 `6`으로 바꿔 PR에서 실패 로그를 확인했습니다.
+
+예상값을 `5`로 되돌리고, 빈 CSV의 수량 합이 `0`인지 확인하는 검사를 추가했습니다.
+
+검사가 통과한 뒤 `main`에 머지했습니다.
+
+[PR 검사 기록](https://github.com/wowuwewn/orderlab-project/pull/4)
